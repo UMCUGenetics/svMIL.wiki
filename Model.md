@@ -1,5 +1,7 @@
 # Model description
 
+![](https://github.com/UMCUGenetics/integrative-omics/blob/master/img/annotatorModel.png)
+
 _Note 1_: none of the current conventions and model choices are definite, and can be changed if required. Please make a mention or open an issue on GitHub to let everyone know if you have good ideas about how to improve the model. 
 
 _Note 2_: all class names should correspond to the names of the files for clarity. E.g., the Annotator class should be found in annotator.py. Conventionally, in Python, class names are capitalized, but their corresponding file name are not. 
