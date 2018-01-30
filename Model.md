@@ -22,7 +22,7 @@ s2	- (required only for SVs) Start position of the variant on the second chromos
 e2	- (required only for SVs) End position of the variant on the second chromosome <br />
 somatic - (required only for SNVs/SNPs) Value can be yes/no depending on the variant type <br />
 
-_Note 4_: the input data supports SVs, SNVs and SNPs.
+_Note 4_: the input data supports SVs, SNVs and SNPs. The column order is not relevant, other columns can be present but are not yet used by the model.
 
 **Example files**: TP.txt (true positive SVs) and TN.txt (true negative SVs). <br />
 
