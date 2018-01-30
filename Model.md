@@ -17,11 +17,12 @@ _Note 3_: all class-specific documentation should be written in the correspondin
 chr1	- First chromosome the variant is located on <br />
 s1	- Start position of the variant on the first chromosome <br />
 e1	- End position of the variant on the first chromosome <br />
-chr2	- Second chromosome the variant is located on <br />
-s2	- Start position of the variant on the second chromosome <br />
-e2	- End position of the variant on the second chromosome <br />
+chr2	- (required only for SVs) Second chromosome the variant is located on <br />
+s2	- (required only for SVs) Start position of the variant on the second chromosome <br />
+e2	- (required only for SVs) End position of the variant on the second chromosome <br />
+somatic - (required only for SNVs/SNPs) Value can be yes/no depending on the variant type <br />
 
-_Note 4_: the input data supports SVs. For SNVs, it should be defined how to fill in this file for SNVs. 
+_Note 4_: the input data supports SVs, SNVs and SNPs.
 
 **Example files**: TP.txt (true positive SVs) and TN.txt (true negative SVs). <br />
 
