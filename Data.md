@@ -52,7 +52,7 @@ Column 3, 'End': end position of the TAD <br />
 
 ## Enhancers
 
-**TODO**
+**TODO (not yet used in the code)**
 
 ## TPTNTestSet
 
