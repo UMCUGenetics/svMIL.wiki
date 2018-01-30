@@ -34,9 +34,9 @@ For SVs, if chr1 == chr2, the s1 position is the start of the SV, and e2 is the 
 
 To work with SNVs and SNPs, I made the following changes in main.py:
 
-    - as chr2 is not applicable, copy the value of chr1 to chr2 <br />
-    - copy the value of s1 and e1 are s1, and s2 and e2 are e1. In this way, confidence intervals could be allowed   for SNPs/SNVs. <br />
-    - a header called 'somatic' is required, which can have the values yes/no, and is used to determine if the value is a SNP or SNV. <br />
+- as chr2 is not applicable, copy the value of chr1 to chr2 <br />
+- copy the value of s1 and e1 are s1, and s2 and e2 are e1. In this way, confidence intervals could be allowed   for SNPs/SNVs. <br />
+- a header called 'somatic' is required, which can have the values yes/no, and is used to determine if the value is a SNP or SNV. <br />
 
 A 'regionType' is provided to the model (together with chr1, s1, e1, chr2, s2 and e2), which is 'SV' if the variant has both a chr1 and chr2 defined in the original input file, and if not, is 'SNV' if somatic = yes, and 'SNP' if somatic = no. Any other columns in the file are optional, but are currently not used by the model.
 
