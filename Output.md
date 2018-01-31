@@ -4,9 +4,9 @@ This page contains information about the output file(s) of the model. It should 
 
 ## Output
 
-File: output/(filename.txt), example in output/TP_annotations.txt, which are annotations for all True Positive SVs in data/TPTNTestSet/TP.txt
-Description: each row describes the genomic position of a structural variant and its associated annotations. 
-Format: tab-separated (format is debatable)
+File: output/(filename.txt), example in output/TP_annotations.txt, which are annotations for all True Positive SVs in data/TPTNTestSet/TP.txt <br />
+Description: each row describes the genomic position of a structural variant and its associated annotations. <br />
+Format: tab-separated (format is debatable) <br />
 
 Example:
 
