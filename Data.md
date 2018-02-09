@@ -98,7 +98,7 @@ Per-column description: same as the 70000 pathogenic SVs
 
 ## Dependencies
 
-** Important: ** To run the annotation pipeline, Neo4J is not required. However, to generate the intermediate files and re-create the degree file that is used for annotation, Neo4J version 3.3 is required. Download the zip file from the GitHub repo and follow the installation instructions (make sure to enable -DSkipTests). 
+**Important:** To run the annotation pipeline, Neo4J is not required. However, to generate the intermediate files and re-create the degree file that is used for annotation, Neo4J version 3.3 is required. Download the zip file from the GitHub repo and follow the installation instructions (make sure to enable -DSkipTests). 
 
 ## Annotations
 
