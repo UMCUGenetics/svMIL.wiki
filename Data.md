@@ -124,11 +124,11 @@ Example: <br />
 
 ## Writing the data to Neo4J
 
-Dataset: *.RAWobserved, for each folder in HUVEC_interchromosomal/chr?_chr?/MAPGQ0/
-Source: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE63525, GSE63525_HUVEC_interchromosomal_contact_matrices.tar.gz
-Processed by: writeHiCToNeo4j.py, calls importData.sh (currently the data path is hardcoded)
-Output: Interchromosomal/regions.csv and Interchromosomal/regions_regions_rel.csv
-Result: The input dataset is uploaded to Neo4J in graph format
+Dataset: *.RAWobserved, for each folder in HUVEC_interchromosomal/chr?_chr?/MAPGQ0/ <br />
+Source: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE63525, GSE63525_HUVEC_interchromosomal_contact_matrices.tar.gz <br />
+Processed by: writeHiCToNeo4j.py, calls importData.sh (currently the data path is hardcoded) <br />
+Output: Interchromosomal/regions.csv and Interchromosomal/regions_regions_rel.csv <br />
+Result: The input dataset is uploaded to Neo4J in graph format <br />
 
 
 
