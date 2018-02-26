@@ -130,9 +130,10 @@ Example: <br />
 
 Dataset: *.RAWobserved, for each folder in HUVEC_interchromosomal/chr?_chr?/MAPGQ0/ <br />
 Source: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE63525, GSE63525_HUVEC_interchromosomal_contact_matrices.tar.gz <br />
-Processed by: writeHiCToNeo4j.py, calls importData.sh (currently the data path is hardcoded) <br />
-Output: Interchromosomal/regions.csv and Interchromosomal/regions_regions_rel.csv <br />
+Processed by: writeHiCToNeo4j.py, calls importData_int(er/ra)chromosomal.sh (currently the data path is hardcoded), depending on if the intrachromosomal setting is set to True or False in the python script <br />
+Output: Int(er/ra)chromosomal/regions.csv and Int(er/ra)chromosomal/regions_regions_rel.csv <br />
 Result: The input dataset is uploaded to Neo4J in graph format <br />
+Note: The original raw data can be thresholded to remove interactions that are only seen once. Currently, a threshold of 5 is used. The script thresholdHiCData.py can be run first to create thresholded data, and after which writeHiCToNeo4j.py (update the paths in the settings of this script) can be run to write the thresholded data to Neo4J. 
 
 
 
